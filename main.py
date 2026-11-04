@@ -2,6 +2,11 @@ from pdf2image import convert_from_path
 from pdf2image.exceptions import PDFPageCountError, PDFInfoNotInstalledError, PDFSyntaxError
 from PIL import Image
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 # Disable PIL's decompression‐bomb protection
 Image.MAX_IMAGE_PIXELS = None
 
